@@ -1,5 +1,3 @@
-# Troubleshooting
-
 The DFRobot Romeo is pretty reliable, but there are some issues that can occur that you won't see on an Arduino Uno.
 
 ## Cannot See the Romeo as a Serial Port
