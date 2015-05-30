@@ -1,3 +1,3 @@
 * [[AnotherPage|AnotherPage]]
-* [Home]
+* [[Home|Home]]
 * [Google](http://google.com)
