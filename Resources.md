@@ -2,7 +2,7 @@
 
 Web sites where I've found useful information.
 
-[[Let's Make Robots](http://letsmakerobots.com)
+[Let's Make Robots](http://letsmakerobots.com)
 
 [Seattle Robotics Society](http://www.seattlerobotics.org)
 
