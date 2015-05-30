@@ -1,3 +1,3 @@
-* [Another Page]
+* [AnotherPage]
 * [Home]
-* [[Google][http://google.com]]
+* [Google](http://google.com)
