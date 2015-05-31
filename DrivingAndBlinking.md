@@ -42,3 +42,67 @@ Some lines starting with // in the original have been removed. Those are comment
 
 <dt><code>delay(1000);</code></dt>
 <dd>This instruction causes the sketch to pause for 1000 milliseconds (1 second). You can delay any amount of time you want, from 1 ms to 32,768 ms, about 33 seconds.</dd>
+
+## Details About the Built-in LED
+
+All Arduino boards have an on-board LED connected to digital pin 13. You can turn the LED on by writing a HIGH (+5V) value using `digitalWrite()` to pin 13, and turn it off by writing LOW.
+
+LEDs need resistors connected in-line to limit the amount of current flowing. The board provides a resistor for you. Later, when we control an external LED, we'll have to also add an external resistor.
+
+## Changing Blink Timing
+
+1. Again open the Blink example by going to File > Examples > 01.Basics > Blink.
+1. Save the sketch to a new file using "File > Save As...". You can name it whatever you like, perhaps "MyBlink".
+
+Let's look at the example again. The main work is in the `loop()` function:
+
+    void loop() {
+      digitalWrite(led, HIGH);
+      delay(1000);
+      digitalWrite(led, LOW);
+      delay(1000);
+    }
+
+This code is run repeatedly, forever. It first changes the voltage level on the "led" pin (which is defined to be 13 earlier in the program) to HIGH, or +5 Volts. Then it waits 1000 milliseconds, then changes the voltage level to LOW (zero Volts), and then waits another 1000 ms. This sequence of four steps is run as fast as possible, forever.
+
+### Challenge 1: Fast Blinking
+
+Modify the program to blink the LED on and off twice as fast.
+
+### Challenge 2: Uneven Blinking
+
+Modify the program to blink the LED on for 2 seconds, then off for 1/2 second.
+
+## Details About the Motor Control
+
+The DFRobot Romeo v2 has a built-in motor driver circuit that can control two electric motors. The circuitry is hard-wired to use digital pins 4–7 for control, as follows:
+
+<table style="border-collapse:collapse;border-color:rgb(136,136,136);border-width:1px" border="1" bordercolor="#888" cellspacing="0">
+<tbody>
+<tr>
+<td style="width:61px;height:17px"><b>&nbsp;Pin</b></td>
+<td style="width:117px;height:17px"><b>&nbsp;Usage</b></td>
+</tr>
+<tr>
+<td style="width:61px;height:33px">&nbsp;4<br>
+</td>
+<td style="width:117px;height:33px">&nbsp;M1 direction<br>
+</td>
+</tr>
+<tr>
+<td style="width:61px;height:17px">&nbsp;5</td>
+<td style="width:117px;height:17px">&nbsp;M1 speed<br>
+</td>
+</tr>
+<tr>
+<td style="width:61px;height:17px">&nbsp;6</td>
+<td style="width:117px;height:17px">&nbsp;M2 speed<br>
+</td>
+</tr>
+<tr>
+<td style="width:61px;height:17px">&nbsp;7</td>
+<td style="width:117px;height:17px">&nbsp;M2 direction<br>
+</td>
+</tr>
+</tbody>
+</table>
