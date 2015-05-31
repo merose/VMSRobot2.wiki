@@ -2,7 +2,7 @@ The lessons use example programs from a library created specially for our robot.
 
 ## Installing the Library
 
-1. On the **Releases** tabs, download the latest released ZIP file.
+1. On the [Releases](https://github.com/merose/VMSRobot2/releases) tab, download the latest released ZIP file.
 1. In the Arduino IDE, select Sketch > Import Library... > Add Library...
 1. Browse to the ZIP file you downloaded and click **Choose**.
 
