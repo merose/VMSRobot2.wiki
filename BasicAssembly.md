@@ -8,3 +8,10 @@ First, arrange your robot base so that the two small triangles of holes point to
 
 ![Image of motor bracket mounting location](images/IMG_0726.png)
 ![Image of installed motor brackets](images/IMG_0727.png)
+
+## Attach the Rear Caster
+
+At the back edge there is a rectangle of four holes. Attach the caster wheel there using four #4x1/2" flat-head screws, putting 4mm spacers between the caster and the base.
+
+![Image of caster mounting location](images/IMG_0728.png)
+![Image of installed rear caster](images/IMG_0729.png)
