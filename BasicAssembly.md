@@ -43,3 +43,19 @@ Turn the robot over and attach the DFRobot Romeo v2 microcontroller to the base 
 ![Image of microcontroller mounting location and spacers](images/IMG_0736.png)
 ![Image of installed microcontroller](images/IMG_0737.png)
 
+## Connect the Battery Power Leads
+
+The battery power leads are the red and black wires leading from the battery holder. Push them through the hole in the base toward the top of the robot, then connect them to the leftmost green screw terminals, black going to "–" and red going to "+".
+
+![Image of battery leads going through center hole](images/IMG_0738.png)
+![Image showing battery leads attached to screw mounts](images/IMG_0739.png)
+
+## Connect the Motor Leads
+
+Push the leads from the left motor through the hole toward the top of the robot and connect them to the "M1" terminals. To connect the leads, push only the bare portion of the wire into the terminal and them secure it by turning the screw clockwise until it is tight.
+
+The lead from the top of the motor should go to M1 "–" and the other to M1 "+". Then connect the right motor to M2. The lead from the top of the right motor should go to M2 "+" and the other to M2 "–". That is, the leads from the top of the motors should end up next to each other in the middle two screw terminals.
+
+![Image of motor leads going through center hole](images/IMG_0740.png)
+![Image showing motor leads attached to screw mounts](images/IMG_0741.png)
+
