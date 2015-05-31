@@ -1,5 +1,7 @@
 For the Spring 2015 robot, we'll be using a microcontroller board called the DFRobot Romeo v2. It is compatible with the Arduino Leonardo board, but has special circuitry to make it simpler to wire and control motors, servos, and sensors in a small robot.
 
+![[Romeo V2 image|images/romeo-v2.png]]
+
 The board is manufactured by [DFRobot](http://www.dfrobot.com), a Chinese company that makes and sells various products of interest to robot builders. You can find more about the Romeo v2 on the [Romeo v2 Wiki](https://www.dfrobot.com/wiki/index.php?title=Romeo_V2-All_in_one_Controller_%28R3%29_%28SKU:DFR0225%29) page.
 
 ## Why Not the Arduino Uno?
