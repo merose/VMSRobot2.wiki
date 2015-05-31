@@ -29,3 +29,17 @@ Attach the motors into the motor brackets so that the ends with the motor wires 
 
 ![Image of motor during installation](images/IMG_0733.png)
 ![Image of installed motor](images/IMG_0734.png)
+
+## Attach the Wheels
+
+Attach the wheels to the motor axles using the small screws provided.
+
+![Image showing wheel, mounting screw, and attachment location](images/IMG_0735.png)
+
+## Mount the Microcontroller
+
+Turn the robot over and attach the DFRobot Romeo v2 microcontroller to the base at the left rear, using four #4x1/2" screws and 4mm spacers. The three green screw terminals go toward the center of the robot, and the USB micro connector is toward the left.
+
+![Image of microcontroller mounting location and spacers](images/IMG_0736.png)
+![Image of installed microcontroller](images/IMG_0737.png)
+
