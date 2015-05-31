@@ -77,7 +77,7 @@ Modify the program to blink the LED on for 2 seconds, then off for 1/2 second.
 
 The DFRobot Romeo v2 has a built-in motor driver circuit that can control two electric motors. The circuitry is hard-wired to use digital pins 4–7 for control, as follows:
 
-<table style="border-collapse:collapse;border-color:rgb(136,136,136);border-width:1px" border="1" bordercolor="#888" cellspacing="0">
+<table style="border-collapse:collapse;border-color:rgb(136,136,136);border-width:1px" cellspacing="0">
 <tbody>
 <tr>
 <td style="width:61px;height:17px"><b>&nbsp;Pin</b></td>
@@ -106,3 +106,46 @@ The DFRobot Romeo v2 has a built-in motor driver circuit that can control two el
 </tr>
 </tbody>
 </table>
+
+The two direction pins are controlled by using `digitalWrite()` with a value of HIGH or LOW. The way we wired the motors in class, HIGH means forward for both motors and LOW means backward, but if you wire the motors the opposite way it will reverse the sense.
+
+The speed pins are controlled by using `analogWrite()` with a value from 0 (stopped) to 255 (full power). You'll notice that you can't use values smaller than some threshold, maybe about 50, because the motor will stall.
+
+For example, this code drives both motors forward at top speed:
+
+    digitalWrite(4, HIGH);
+    analogWrite(5, 255);
+    digitalWrite(7, HIGH);
+    analogWrite(6, 255);
+
+Since we may want to change motor speeds in various ways in a sketch, and since we may want to go backward or forward, all the example sketches from this point forward will isolate the motor control into a function called `setSpeed`. This function will take two values, the desired speeds of the left and right motors, as integer values from -255 (full reverse) to +255 (full forward). So instead of using the clumsy code above, our sketches would use this code instead:
+
+    setSpeed(255, 255); // Drive full speed ahead.
+
+You may want to look at the `setSpeed` function in more detail in the DriveForward example, below.
+
+## Driving Forward
+In these challenges, you will first try out an example that drives the robot forward, the modify it to change the robot's behavior.
+
+1. Open the example program File > Examples > VMSRobot2 > DriveForward.
+1. Check the program for errors.
+1. Upload the program to your robot.
+1. Disconnect the USB cable from the robot
+1. Pick a spot on the floor where the robot can drive straight for a couple of meters.
+1. Turn on the power, place it on the floor, and press S1. The robot should drive forward for 5 seconds and stop.
+
+### Challenge 3: Driving to the Left and Right
+
+Save the DriveForward program to a new name using Save As..., then modify the program to drive for 5 seconds in a curve to the left. Then modify the program to drive in a curve to the right.
+
+### Challenge 4: Turning in Place
+
+Modify the program to pivot in place to the left and right.
+
+### Challenge 5: There and Back
+
+Modify the program to drive forward, turn around 180 degrees, then drive back, more-or-less to its starting point. (Don't worry if you can't get back to exactly the same spot. Later, we'll add sensors to help.)
+
+### What Else Can You Do?
+
+Make up your own challenge. Can you drive in a circle? A triangle? Zig-zag?
