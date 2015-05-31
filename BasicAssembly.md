@@ -15,3 +15,10 @@ At the back edge there is a rectangle of four holes. Attach the caster wheel the
 
 ![Image of caster mounting location](images/IMG_0728.png)
 ![Image of installed rear caster](images/IMG_0729.png)
+
+## Battery Holder
+
+Attach the battery holder in front of the caster wheel using two #4x1/4" screws. Make sure the two wires are toward the front of the robot, away from the caster.
+
+![Image of battery holder mounting location](images/IMG_0730.png)
+![Image of installed battery holder](images/IMG_0731.png)
