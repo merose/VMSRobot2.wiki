@@ -13,7 +13,11 @@
 
 ***[[Resources|Resources]]***
 
-***[[Robot Design|RobotDesign]]***
+***Robot Design***
+* [[Arduino-compatible Microcontroller|RomeoV2]]
+* [[Parts List|PartsList]]
+* [[Pin Usage|PinUsage]]
+* [[Robot Prototype|RobotPrototype]]
 
 ***[[Robot Software Library|SoftwareLibrary]]***
 
