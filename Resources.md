@@ -30,8 +30,10 @@ Various companies that sell robots, robot kits, robot parts, or electronic compo
 
 [Pololu Robotics and Electronics](http://www.pololu.com)
 
+[Solarbotics](https://solarbotics.com/)
+
 [Parallax](http://www.parallax.com)
 
 [Adafruit](http://www.adafruit.com)
 
-[DF Robot](http://www.dfrobot.com)
+[DFRobot](http://www.dfrobot.com)
