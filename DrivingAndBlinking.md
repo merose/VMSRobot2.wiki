@@ -1,4 +1,4 @@
-In this lesson you will modify example sketches to achieve new goals.
+dIn this lesson you will modify example sketches to achieve new goals.
 
 ## The Structure of Arduino Sketches
 
@@ -84,24 +84,24 @@ The DFRobot Romeo v2 has a built-in motor driver circuit that can control two el
 <td style="width:117px;height:17px"><b>&nbsp;Usage</b></td>
 </tr>
 <tr>
-<td style="width:61px;height:33px">&nbsp;4<br>
+<td style="width:61px;height:33px">&nbsp;4
 </td>
-<td style="width:117px;height:33px">&nbsp;M1 direction<br>
+<td style="width:117px;height:33px">&nbsp;M1 direction
 </td>
 </tr>
 <tr>
 <td style="width:61px;height:17px">&nbsp;5</td>
-<td style="width:117px;height:17px">&nbsp;M1 speed<br>
+<td style="width:117px;height:17px">&nbsp;M1 speed
 </td>
 </tr>
 <tr>
 <td style="width:61px;height:17px">&nbsp;6</td>
-<td style="width:117px;height:17px">&nbsp;M2 speed<br>
+<td style="width:117px;height:17px">&nbsp;M2 speed
 </td>
 </tr>
 <tr>
 <td style="width:61px;height:17px">&nbsp;7</td>
-<td style="width:117px;height:17px">&nbsp;M2 direction<br>
+<td style="width:117px;height:17px">&nbsp;M2 direction
 </td>
 </tr>
 </tbody>
