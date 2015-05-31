@@ -22,3 +22,10 @@ Attach the battery holder in front of the caster wheel using two #4x1/4" screws.
 
 ![Image of battery holder mounting location](images/IMG_0730.png)
 ![Image of installed battery holder](images/IMG_0731.png)
+
+## Put the Motors Into the Brackets
+
+Attach the motors into the motor brackets so that the ends with the motor wires go in front of the motor brackets. You have to angle the motors a bit to get them into the brackets, then straighten them out. Secure the motors into the brackets using the two #4-40x3/4" machine screws and the two #4-40 nuts.
+
+![Image of motor during installation](images/IMG_0733.png)
+![Image of installed motor](images/IMG_0734.png)
