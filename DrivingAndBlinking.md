@@ -1,5 +1,6 @@
 In this lesson you will modify example sketches to achieve new goals.
-The Structure of Arduino Sketches
+
+## The Structure of Arduino Sketches
 
 Programs for an Arduino microcontroller are called sketches. This is an Arduino term that isn't as widely used outside the world of Arduino programming, so I may call them sketches or slip up and call them programs.
 
