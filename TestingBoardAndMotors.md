@@ -24,3 +24,5 @@ You need to install the Arduino IDE. The DFRobot Romeo v2 microcontroller on the
 1. Check the program for errors by clicking the checkmark icon, as shown below. (There shouldn't be any errors since this is an Arduino example program!)
 1. Upload the program to your robot by clicking the right error icon, as shown below. On Windows, additional drivers may install at this point. That is normal.
 1. Verify that the white LED on the left of the Romeo board blinks on and off.
+
+![Image of Blink sketch](images/blink-sketch.png)
