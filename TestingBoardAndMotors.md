@@ -55,3 +55,11 @@ Now we'll run another example program to verify that the motors are wired correc
 If everything is wired correctly, the left wheel should spin forward for 3 seconds, then back for 3 seconds, then the right should do the same. If the motor spins backward first, it is wired backwards. In that case switch the two wires at the M1 or M2 terminal from "+" to "–" and vice versa.
 
 ![Image of Romeo V2 showing built-in switch locations](images/romeo-v2-switches.png)
+
+## Running the Robot Untethered
+
+1. Unplug the USB cable from the robot.
+1. Turn on the robot power using the slide switch. The red light should go on.
+1. Place the robot on the ground and press the "S1" switch.
+
+The robot should turn to the right and then back, then turn to the left and back to about where it started. Congratulations! Your robot has moved autonomously for the first time!
