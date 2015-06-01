@@ -16,6 +16,7 @@ You can also read voltages set by external circuitry. The easiest is to detect w
 <pre>pinMode(12, INPUT);</pre>
 1. Modify the loop() code to put a decision around the blinking code like this:
 
+<pre>
     void loop() {
       // Blink only if the button is pressed.
       if (digitalRead(12) == HIGH) {
@@ -25,6 +26,7 @@ You can also read voltages set by external circuitry. The easiest is to detect w
         delay(1000);               // wait for a second
       }
     }
+</pre>
 
 ![Image of breadboard circuit for external switch](images/IMG_0776.jpg)
 
