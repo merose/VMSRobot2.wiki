@@ -13,7 +13,7 @@ You can also read voltages set by external circuitry. The easiest is to detect w
 1. Open the Blink example in the Arduino IDE via File > Examples > 01.Basic > Blink.
 1. Save the sketch to a new file called ButtonBlink by using File > Save As...
 1. Add this line to the bottom of the setup() function to indicate that we will read the button input on digital pin 12:  
-    `pinMode(12, INPUT);`
+<pre>    pinMode(12, INPUT);</pre>
 1. Modify the loop() code to put a decision around the blinking code like this:  
 `void loop() {`  
 `// Blink only if the button is pressed.`  
