@@ -1,4 +1,4 @@
-Now that the encoders are wired up, it's time to test them. Eventually we want to read them using something called **interrupt processing**, but we'll start by reading the **analog input value**, which represents the voltage coming out of the photo IC.
+Now that the encoders are wired up, it's time to test them. Eventually we want to read them using something called *interrupt processing*, but we'll start by reading the *analog input value*, which represents the voltage coming out of the photo IC.
 
 ## How the Photo ICs Work
 
