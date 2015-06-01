@@ -2,7 +2,7 @@ Your robot can also make music! We’ll learn how to use a very simple piezoelec
 
 ## Making Music from a Computer
 
-Well, it depends on what you call “music.” We’re going to use a com- ponent called a piezoelectric buzzer.
+Well, it depends on what you call “music.” We’re going to use a component called a piezoelectric buzzer.
 
 ![Image of piezoelectric buzzer](images/Passive-Buzzer-5V-42-Ohms-228x228.jpg)
 
