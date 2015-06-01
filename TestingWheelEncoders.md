@@ -6,7 +6,7 @@ The photo ICs combine two components into one package: 1) an infrared LED, to il
 
 ## Reading Analog Voltages
 
-The pins A0 through A5 are six **analog input pins**. (You can also use them for digital output, but we won't be using them that way.) Those pins measure a voltage from 0V to +5V and give a corresponding integer value from 0 (=0V) to 1023 (=+5V). We don't care so much about the actual voltage as about the integer value.
+The pins A0 through A5 are six *analog input pins*. (You can also use them for digital output, but we won't be using them that way.) Those pins measure a voltage from 0V to +5V and give a corresponding integer value from 0 (=0V) to 1023 (=+5V). We don't care so much about the actual voltage as about the integer value.
 Using analogRead()
 
 We read the value on any of the six analog pins by using `analogRead()`. For example, to read the value on pin 4:
