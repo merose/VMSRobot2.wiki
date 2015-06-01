@@ -30,3 +30,24 @@ The buzzer is a round, black cylinder with two pins sticking out the bottom. We 
 If everything worked, a simple melody should play.
 
 ## Wiring Details
+
+![Breadboard images of the piezo buzzer](images/piezo-buzzer_bb.png)
+![Schematic of the piezo buzzer](images/piezo-buzzer_schem.png)
+
+## Challenges
+The notes in the tune are entered in the array melody as NOTE C4, NOTE G3, NOTE G3, etc. These stand for C in the fourth octave, G in the third octave, etc.
+
+![Image of an octave on a piano keyboard](images/Octave.png)
+
+The durations of the notes are listed in the array noteDurations as 4, 8, 8, 4, etc. These are used as the denominator of a fraction of a second.
+
+**Problem 1.** Can you make the tune play at half the speed? How about twice the speed?
+
+**Problem 2.** Can you modify the melody and noteDurations arrays to play the tune twice?
+
+**Problem 3.** Can you play a different tune? One possibility is Frere Jacques: C4, D4, E4, C4, C4, D4, E4, C4, E4, F4, G4, E4, F4, G4. Another possibility is Beethoven’s “Ode to Joy” from the finale of his Ninth Symphony: E4, E4, F4, G4, G4, F4, E4, D4, C4, C4, D4, E4, E4, D4, D4.
+
+**Problem 4.** Can you change the program so that the durations in the array noteDurations are all multiples of the shortest note? That is, the shortest note should be 1. Twice that long should be 2, three times that long should be 3, etc.
+
+**Problem 5.** Write your own program to generate tones, but don’t use the NOTE C4 style as in the example. Instead, call tone(8, frequency) using a number for the frequency. For example, 440 is A4. You double the frequency to go up an octave, and halve it to go down an octave.
+Can you figure out the frequencies of a tune you like?
