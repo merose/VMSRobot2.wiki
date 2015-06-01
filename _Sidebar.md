@@ -10,6 +10,7 @@
 * [[7. Detecting a Button Press|DetectingButtonPress]]
 * [[8. Wiring the Wheel Encoders|WiringWheelEncoders]]
 * [[9. Testing the Wheel Encoders|TestingWheelEncoders]]
+* [[10. Making Music with a Piezo Buzzer|MakingMusic]]
 
 ***[[Resources|Resources]]***
 
