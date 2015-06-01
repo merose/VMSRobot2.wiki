@@ -2,7 +2,7 @@
 
 You can also read voltages set by external circuitry. The easiest is to detect whether there is voltage or not, in other words to read a 0 or a 1, depending on whether positive voltage is present.
 
-![Image of breadboard circuit for external switch](images/reading-a-switch_bb.jpg)
+![Image of breadboard circuit for external switch](images/reading-a-switch_bb.jpg)  
 ![Image of breadboard circuit for external switch](images/reading-a-switch_schem.jpg)
 
 1. Connect the button across two free rows near the middle of the breadboard.
