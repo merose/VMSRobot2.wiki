@@ -17,15 +17,15 @@ You can also read voltages set by external circuitry. The easiest is to detect w
 1. Modify the loop() code to put a decision around the blinking code like this:
 
 <pre>
-    void loop() {
-      // Blink only if the button is pressed.
-      if (digitalRead(12) == HIGH) {
-        digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
-        delay(1000);               // wait for a second
-        digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
-        delay(1000);               // wait for a second
-      }
-    }
+void loop() {
+  // Blink only if the button is pressed.
+  if (digitalRead(12) == HIGH) {
+    digitalWrite(led, HIGH);   // turn the LED on (HIGH is the voltage level)
+    delay(1000);               // wait for a second
+    digitalWrite(led, LOW);    // turn the LED off by making the voltage LOW
+    delay(1000);               // wait for a second
+  }
+}
 </pre>
 
 ![Image of breadboard circuit for external switch](images/IMG_0776.jpg)
