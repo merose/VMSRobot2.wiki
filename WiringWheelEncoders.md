@@ -17,6 +17,6 @@ Now we're ready to add "wheel encoders", circuitry that will allow us to determi
 
 ## Wiring Diagram
 
-Here's the wiring diagram for the left wheel encoder. The right encoder is the same, except we're going to go to analog pin 5.
+Here's the wiring diagram for the both encoders.
 
-![Schematic of wheel encoder](images/encoder-pull-up_schem.png)
+![Schematic of wheel encoder](images/encoder-combined-diagram_schem.png)
