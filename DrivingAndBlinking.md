@@ -1,4 +1,4 @@
-dIn this lesson you will modify example sketches to achieve new goals.
+In this lesson you will modify example sketches to achieve new goals.
 
 ## The Structure of Arduino Sketches
 
