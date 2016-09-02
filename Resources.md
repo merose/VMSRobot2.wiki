@@ -24,6 +24,8 @@ Various companies that sell robots, robot kits, robot parts, or electronic compo
 
 [DigiKey](http://www.digikey.com)
 
+[Online Components](http://www.onlinecomponents.com)
+
 [Mouser](http://www.mouser.com)
 
 [SparkFun](https://www.sparkfun.com)
