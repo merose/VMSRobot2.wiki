@@ -39,3 +39,5 @@ Various companies that sell robots, robot kits, robot parts, or electronic compo
 [Adafruit](http://www.adafruit.com)
 
 [DFRobot](http://www.dfrobot.com)
+
+[Eaton Electronics](https://www.eaton.com/elx)
