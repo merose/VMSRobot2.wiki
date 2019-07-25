@@ -10,6 +10,10 @@ Web sites where I've found useful information.
 
 [Home Brew Robotics Club](http://www.hbrobotics.org)
 
+[All About Circuits](https://www.allaboutcircuits.com) - Useful information and tools on everything electrical engineering
+
+[EE Power](https://www.eepower.com) - power focused textbook on fundamentals
+
 ## Local Maker Space
 
 We also have a maker space in downtown Livermore that has people interested in Robotics: [Robot Garden](http://robotgarden.org)
